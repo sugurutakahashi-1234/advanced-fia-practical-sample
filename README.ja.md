@@ -30,13 +30,6 @@
 [![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/issues?q=is%3Aissue+is%3Aclosed)
 [![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed-raw/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/pulls?q=is%3Apr+is%3Aclosed)
 
-#### Release & Tag
-
-[![GitHub Tag](https://img.shields.io/github/v/tag/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/tags)
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/releases)
-[![GitHub Release Date](https://img.shields.io/github/release-date/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/releases)
-[![GitHub commits since latest release](https://img.shields.io/github/commits-since/suguruTakahashi-1234/advanced-fia-practical-sample/latest)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample)
-
 #### Commit Activity
 
 [![GitHub last commit](https://img.shields.io/github/last-commit/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/commits)
@@ -45,16 +38,6 @@
 [![GitHub commit activity (Year)](https://img.shields.io/github/commit-activity/y/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample)
 [![GitHub commit activity (Total)](https://img.shields.io/github/commit-activity/t/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/commits)
 
-#### Workflow Status
-
-[![GitHub Actions Workflow Status (tag_and_release_note_gen.yml)](https://img.shields.io/github/actions/workflow/status/suguruTakahashi-1234/advanced-fia-practical-sample/tag_and_release_note_gen.yml)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/actions/workflows/tag_and_release_note_gen.yml)
-[![GitHub Actions Workflow Status (swift_docc_hosting.yml)](https://img.shields.io/github/actions/workflow/status/suguruTakahashi-1234/advanced-fia-practical-sample/swift_docc_hosting.yml)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/actions/workflows/swift_docc_hosting.yml)
-[![GitHub Actions Workflow Status (multilingual_readme_check.yml)](https://img.shields.io/github/actions/workflow/status/suguruTakahashi-1234/advanced-fia-practical-sample/multilingual_readme_check.yml)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/actions/workflows/multilingual_readme_check.yml)
-
-#### Repobeats
-
-![Alt](https://repobeats.axiom.co/api/embed/5b56b1463141243113a329e64307a3ee65984c2f.svg "Repobeats analytics image")
-
 ## Development
 
 ### Requirement
@@ -62,7 +45,7 @@
 ![macOS](https://img.shields.io/badge/macOS-14.5+-brightgreen?logo=macos)
 ![Xcode](https://img.shields.io/badge/Xcode-16.0-brightgreen?logo=xcode)
 ![Swift](https://img.shields.io/badge/Swift-6.0-brightgreen?logo=swift)
-![npm](https://img.shields.io/badge/npm-10.5.0+-brightgreen?logo=npm)
+![npm](https://img.shields.io/badge/npm-10.5.1+-brightgreen?logo=npm)
 
 - macOS
   - 14.5 or Later
@@ -93,7 +76,7 @@
 
 - **アーキテクチャ**
   -  Clean Architecture の設計概念をベースにした [Framework-Independent Architecture (FIA)](https://github.com/suguruTakahashi-1234/framework-independent-architecture) の適応
-  - Swfit Package Manager によるマルチモジュール、マルチプロジェクト構成
+  - Swift Package Manager によるマルチモジュール、マルチプロジェクト構成
 - **テスト**
   - [swift-testing](https://github.com/apple/swift-testing) によるテストコードの記述
   - [Mockolo](https://github.com/uber/mockolo) でのテスト用 Mock の自動生成
@@ -101,7 +84,7 @@
   - TestPlan による多言語テスト対応
   - XCUITest による UI テスト
 - **Swift 6 対応**
-  - Swift Concurrency Cheacking の Complete 対応
+  - Swift Concurrency Checking の Complete 対応
   - protocol の `any` / `some` 対応
     - `any protocol` は使わず、すべて `some protocol` として実装
 - **新しい技術への挑戦**
@@ -112,10 +95,9 @@
   - [Sourcery](https://github.com/krzysztofzablocki/Sourcery) によるボイラープレートコードの自動生成
   - [Periphery](https://github.com/peripheryapp/periphery) による不要なコードの静的解析
   - [Swift-DocC](https://www.swift.org/documentation/docc/) による Documentation as Code の取り組み
-  - GitHub Actions による [Swift-DocC](https://www.swift.org/documentation/docc/) の Hosting
 - **ライブラリ管理**
-  - Swfit Package Manager
-  - [Mint](https://github.com/yonaskolb/Mint) (Swfit Package Manager 経由での導入)
+  - Swift Package Manager
+  - [Mint](https://github.com/yonaskolb/Mint) (Swift Package Manager 経由での導入)
 
 ### Architecture
 
@@ -185,7 +167,7 @@ $ make spm-dependencies-mermaid-gen
 
 ## Documents
 
-[Host Swift-DocC](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/actions/workflows/swift_docc_hosting.yml) の GitHub Actions によって、以下のリンクにドメイン層のコードの Swift-DocC をホスティングしています。
+このリポジトリの Swift-DocC はホスティングしていません。以下のリンクは、Swift 5.10 版の [FIA Practical Sample](https://github.com/suguruTakahashi-1234/fia-practical-sample) のドメイン層のコードの Swift-DocC です。
 
 - [DomainLayer](https://sugurutakahashi-1234.github.io/fia-practical-sample/documentation/domainlayer/)
 

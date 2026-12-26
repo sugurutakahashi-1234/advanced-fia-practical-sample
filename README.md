@@ -30,13 +30,6 @@ This repository is a sample iOS application implemented in Swift, based on the d
 [![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/issues?q=is%3Aissue+is%3Aclosed)
 [![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed-raw/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/pulls?q=is%3Apr+is%3Aclosed)
 
-#### Release & Tag
-
-[![GitHub Tag](https://img.shields.io/github/v/tag/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/tags)
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/releases)
-[![GitHub Release Date](https://img.shields.io/github/release-date/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/releases)
-[![GitHub commits since latest release](https://img.shields.io/github/commits-since/suguruTakahashi-1234/advanced-fia-practical-sample/latest)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample)
-
 #### Commit Activity
 
 [![GitHub last commit](https://img.shields.io/github/last-commit/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/commits)
@@ -45,16 +38,6 @@ This repository is a sample iOS application implemented in Swift, based on the d
 [![GitHub commit activity (Year)](https://img.shields.io/github/commit-activity/y/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample)
 [![GitHub commit activity (Total)](https://img.shields.io/github/commit-activity/t/suguruTakahashi-1234/advanced-fia-practical-sample)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/commits)
 
-#### Workflow Status
-
-[![GitHub Actions Workflow Status (tag_and_release_note_gen.yml)](https://img.shields.io/github/actions/workflow/status/suguruTakahashi-1234/advanced-fia-practical-sample/tag_and_release_note_gen.yml)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/actions/workflows/tag_and_release_note_gen.yml)
-[![GitHub Actions Workflow Status (swift_docc_hosting.yml)](https://img.shields.io/github/actions/workflow/status/suguruTakahashi-1234/advanced-fia-practical-sample/swift_docc_hosting.yml)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/actions/workflows/swift_docc_hosting.yml)
-[![GitHub Actions Workflow Status (multilingual_readme_check.yml)](https://img.shields.io/github/actions/workflow/status/suguruTakahashi-1234/advanced-fia-practical-sample/multilingual_readme_check.yml)](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/actions/workflows/multilingual_readme_check.yml)
-
-#### Repobeats
-
-![Alt](https://repobeats.axiom.co/api/embed/5b56b1463141243113a329e64307a3ee65984c2f.svg "Repobeats analytics image")
-
 ## Development
 
 ### Requirement
@@ -62,7 +45,7 @@ This repository is a sample iOS application implemented in Swift, based on the d
 ![macOS](https://img.shields.io/badge/macOS-14.5+-brightgreen?logo=macos)
 ![Xcode](https://img.shields.io/badge/Xcode-16.0-brightgreen?logo=xcode)
 ![Swift](https://img.shields.io/badge/Swift-6.0-brightgreen?logo=swift)
-![npm](https://img.shields.io/badge/npm-10.5.0+-brightgreen?logo=npm)
+![npm](https://img.shields.io/badge/npm-10.5.1+-brightgreen?logo=npm)
 
 - macOS
   - 14.5 or Later
@@ -112,7 +95,6 @@ This repository is a sample iOS application implemented in Swift, based on the d
   - Automatic generation of boilerplate code with [Sourcery](https://github.com/krzysztofzablocki/Sourcery)
   - Static analysis of unused code with [Periphery](https://github.com/peripheryapp/periphery)
   - Documentation as Code initiative with [Swift-DocC](https://www.swift.org/documentation/docc/)
-  - Hosting of [Swift-DocC](https://www.swift.org/documentation/docc/) with GitHub Actions
 - **Library Management**
   - Swift Package Manager
   - [Mint](https://github.com/yonaskolb/Mint) (introduced via Swift Package Manager)
@@ -185,7 +167,7 @@ The project has the following GitHub Actions set up to aid development.
 
 ## Documents
 
-The GitHub Actions of [Host Swift-DocC](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample/actions/workflows/swift_docc_hosting.yml) are hosting the Swift-DocC of the domain layer code at the following link.
+The Swift-DocC for this repository is not hosted. The following link is the Swift-DocC of the domain layer code of [FIA Practical Sample](https://github.com/suguruTakahashi-1234/fia-practical-sample), the Swift 5.10 version.
 
 - [DomainLayer](https://sugurutakahashi-1234.github.io/fia-practical-sample/documentation/domainlayer/)
 
